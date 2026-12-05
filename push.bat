@@ -8,36 +8,50 @@ echo     CreateAero - Packwiz Updater
 echo ==================================
 echo.
 
-echo [1/5] Packwiz Index aktualisieren...
-cd /d "%~dp0CreateAero-Packwiz"
+set "SOURCE=C:\Users\marco\AppData\Roaming\ModrinthApp\profiles\Create Server 1.0.0\mods"
+set "PACKWIZ=%~dp0CreateAero-Packwiz"
+set "CLIENT_MODS=%PACKWIZ%\mods"
 
-packwiz refresh
+echo [1/5] Modrinth Mods synchronisieren...
+
+if not exist "%SOURCE%" (
+    echo FEHLER: Modrinth Mods-Ordner nicht gefunden!
+    goto error
+)
+
+robocopy "%SOURCE%" "%CLIENT_MODS%" /E /PURGE
+if errorlevel 8 goto error
+
+echo.
+echo [2/5] Packwiz Index aktualisieren...
+
+cd /d "%PACKWIZ%"
+packwiz.exe refresh
 if errorlevel 1 goto error
 
 echo.
-echo [2/5] Zum GitHub Repository wechseln...
+echo [3/5] Git Repository wechseln...
+
 cd /d "%~dp0"
-
-echo.
-echo [3/5] Git Status...
-git status
 if errorlevel 1 goto error
 
 echo.
-echo [4/5] Aenderungen committen...
+echo [4/5] Git Aenderungen committen...
+
 git add .
 if errorlevel 1 goto error
 
 git diff --cached --quiet
 if errorlevel 1 (
-    git commit -m "Update modpack and index"
+    git commit -m "Update mods and packwiz index"
     if errorlevel 1 goto error
 ) else (
-    echo Keine neuen Aenderungen vorhanden.
+    echo Keine neuen Aenderungen.
 )
 
 echo.
 echo [5/5] Zu GitHub pushen...
+
 git push
 if errorlevel 1 goto error
 
@@ -45,15 +59,13 @@ echo.
 echo ==================================
 echo       UPDATE ERFOLGREICH!
 echo ==================================
-echo.
 pause
 exit /b 0
 
 :error
 echo.
 echo ==================================
-echo          FEHLER!
+echo             FEHLER!
 echo ==================================
-echo.
 pause
 exit /b 1
