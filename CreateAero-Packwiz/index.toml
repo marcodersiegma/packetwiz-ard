@@ -1,2 +1,145 @@
 hash-format = "sha256"
-files = []
+
+[[files]]
+file = "mods/CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar"
+hash = "7c24db9dcca87511d9aab50a677282990fcd3dad85c6d94f9e3fcaf66c359f09"
+
+[[files]]
+file = "mods/DnDesires-1.21.1-2.3a-BETA.jar"
+hash = "d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379"
+
+[[files]]
+file = "mods/aeroworks-1.5.0.jar"
+hash = "7e9745569a75eb613a9f75c9308aa2c806d3f0fab3a272d98647a13d3fa41641"
+
+[[files]]
+file = "mods/azimuth-1.4.10.jar"
+hash = "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
+
+[[files]]
+file = "mods/ballastmod-0.1.1.jar"
+hash = "7200de0da7fc271f51e7e1d7c436228d8b1f95114c58ff9c4dc82622786be699"
+
+[[files]]
+file = "mods/bits_n_bobs-2.3.5.jar"
+hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
+
+[[files]]
+file = "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar"
+hash = "eab9c71e0cc133c38f1063fc9c892599207240a1f0559ce1e3ecddc4ad7aa759"
+
+[[files]]
+file = "mods/create-1.21.1-6.0.10.jar"
+hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
+
+[[files]]
+file = "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar"
+hash = "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
+
+[[files]]
+file = "mods/create_aeronautics_transmission_linkage-0.2.9.jar"
+hash = "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41"
+
+[[files]]
+file = "mods/create_connected-1.3.4-mc1.21.1.jar"
+hash = "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
+
+[[files]]
+file = "mods/create_radar-5.1.3-1.21.1.jar"
+hash = "f06300fe8a5e663720f38944094b2f367d6912e15a4e1c6c0daf4369cb6d2c25"
+
+[[files]]
+file = "mods/create_ultimate_factory-2.2.4-neoforge-1.21.1.jar"
+hash = "b95dcdd43c859eaf1825f33b2b4c42226187a1e875d368b0b24ed0be1e0fa1b0"
+
+[[files]]
+file = "mods/createaddition-1.7.2.jar"
+hash = "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
+
+[[files]]
+file = "mods/createadvancedoptimization-1.7.jar"
+hash = "b06523ae3f565776e95ad60dd33d513bcad34200158ed72d8a214c0b33ee9031"
+
+[[files]]
+file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
+hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
+
+[[files]]
+file = "mods/createdieselgenerators-1.21.1-1.3.16.jar"
+hash = "e04eba6ea9b959f0e8fdfe2aeceafd445ccd777a0a0e5aacd011123d49cdffcd"
+
+[[files]]
+file = "mods/createharmonics-neoforge-1.21.1-1.1.8.jar"
+hash = "935ff8813127bf14c14d026b45bcbab3375eb59e2b7276af50a8342216e88538"
+
+[[files]]
+file = "mods/createpropulsion-2.1.jar"
+hash = "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a"
+
+[[files]]
+file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
+hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
+
+[[files]]
+file = "mods/emi-1.1.24+1.21.1+neoforge.jar"
+hash = "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c"
+
+[[files]]
+file = "mods/gws_aeronautics_copycats-1.0.1.jar"
+hash = "06e99b64e36e2a34bc319563f00973ab0a17a0fdf5b823d99210e69e23e04724"
+
+[[files]]
+file = "mods/kotlinforforge-5.13.0-all.jar"
+hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+
+[[files]]
+file = "mods/lemonbirds-1.4.4.jar"
+hash = "8a165d4ea71a7d6d91aa9dfca8523be52b775f6f2d6031db7ea95f11fca8509d"
+
+[[files]]
+file = "mods/loconautics-0.1.4BETA.jar"
+hash = "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
+
+[[files]]
+file = "mods/matthiesen-core-neoforge-2.0.2.jar"
+hash = "db557f1af36ca752823ce1a88f7396d9dad7878c33499c1e25f60a58d38a05bc"
+
+[[files]]
+file = "mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar"
+hash = "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f"
+
+[[files]]
+file = "mods/packwiz-ard-neoforge-1.0.0-beta.12.jar"
+hash = "8c585fd61b5ad686b643af96d8036544365f3472c978734b801b75ade2a6f005"
+
+[[files]]
+file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar"
+hash = "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+
+[[files]]
+file = "mods/sable-neoforge-1.21.1-2.0.6.jar"
+hash = "9c199157843bf953a47dff625fc5bb41c01a90538d35ad18e6996bbcb8a617c2"
+
+[[files]]
+file = "mods/sable_player_ragdoll-1.21.1-0.8.1.jar"
+hash = "52231de8cf20713040e948ec41c0813d8b1eab2e7ec327c1ff5da8bdc3ba33fd"
+
+[[files]]
+file = "mods/sable_ragdoll_dummies-1.0.0-neoforge-1.21.1.jar"
+hash = "fdd779a55b56ed0645a32d9eb2fb182df5a7cbfc5a029702cc1c44315b486eb4"
+
+[[files]]
+file = "mods/sablecreativedim-1.1.0.jar"
+hash = "0613dbab6fcddcca8eb7ded0515db321e98ce251e536aa464d26f2abf47decd7"
+
+[[files]]
+file = "mods/smart_bounds-1.1.0.jar"
+hash = "506ef97305ceda8d82d65621d72096ac9a20decfc58cabafe55fa3a771cd646b"
+
+[[files]]
+file = "mods/struts-1.3.1.jar"
+hash = "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
+
+[[files]]
+file = "mods/trading_floor-3.0.16.jar"
+hash = "f0aacddb1f8f191f13b79c603e52bd49a6d1cb918078d8a3bdcb2621c88b8d40"
