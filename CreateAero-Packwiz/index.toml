@@ -17,10 +17,6 @@ file = "mods/azimuth-1.4.10.jar"
 hash = "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
 
 [[files]]
-file = "mods/ballastmod-0.1.1.jar"
-hash = "7200de0da7fc271f51e7e1d7c436228d8b1f95114c58ff9c4dc82622786be699"
-
-[[files]]
 file = "mods/bits_n_bobs-2.3.5.jar"
 hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
 
@@ -35,11 +31,6 @@ hash = "ef87fe5709f1ba1f5b8bb20a2925b5afb4669e178fd6d8bf10c167759eefe37a"
 [[files]]
 file = "mods/create-aeronautics-bundled-1.21.1-1.3.3.jar"
 hash = "f430c52eedc1a20f7458c9f5b07cc212fe90869bd302c69c6dedf7b75a2a5c9f"
-
-[[files]]
-file = "mods/create-aeronautics.pw.toml"
-hash = "19005d189b90d95b5b981784480f1a39bf24022535f71b9afd7175e17216a038"
-metafile = true
 
 [[files]]
 file = "mods/create_aeronautics_transmission_linkage-0.2.9.jar"
@@ -90,16 +81,20 @@ file = "mods/emi-1.1.24+1.21.1+neoforge.jar"
 hash = "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c"
 
 [[files]]
+file = "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
+hash = "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5"
+
+[[files]]
 file = "mods/gws_aeronautics_copycats-1.0.1.jar"
 hash = "06e99b64e36e2a34bc319563f00973ab0a17a0fdf5b823d99210e69e23e04724"
 
 [[files]]
-file = "mods/kotlinforforge-5.13.0-all.jar"
-hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+file = "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
+hash = "e546b5c9dfe17d5ccb0d44dd6e62860ea990070d60b1c26111ffd47d09da676b"
 
 [[files]]
-file = "mods/lemonbirds-1.4.4.jar"
-hash = "8a165d4ea71a7d6d91aa9dfca8523be52b775f6f2d6031db7ea95f11fca8509d"
+file = "mods/kotlinforforge-5.13.0-all.jar"
+hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
 
 [[files]]
 file = "mods/loconautics-0.1.4BETA.jar"
@@ -138,6 +133,10 @@ file = "mods/sablecreativedim-1.1.0.jar"
 hash = "0613dbab6fcddcca8eb7ded0515db321e98ce251e536aa464d26f2abf47decd7"
 
 [[files]]
+file = "mods/skinrestorer-2.11.1+1.21-neoforge.jar"
+hash = "f2c6962fd3102743f795d174d9419cf03ffd5b58f545903b04ee991b5e371a16"
+
+[[files]]
 file = "mods/smart_bounds-1.1.0.jar"
 hash = "506ef97305ceda8d82d65621d72096ac9a20decfc58cabafe55fa3a771cd646b"
 
@@ -148,3 +147,7 @@ hash = "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
 [[files]]
 file = "mods/trading_floor-3.0.16.jar"
 hash = "f0aacddb1f8f191f13b79c603e52bd49a6d1cb918078d8a3bdcb2621c88b8d40"
+
+[[files]]
+file = "mods/worldedit-mod-7.3.8.jar"
+hash = "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca"
