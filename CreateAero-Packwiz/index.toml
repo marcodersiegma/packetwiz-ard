@@ -69,6 +69,10 @@ file = "mods/createharmonics-neoforge-1.21.1-1.1.8.jar"
 hash = "935ff8813127bf14c14d026b45bcbab3375eb59e2b7276af50a8342216e88538"
 
 [[files]]
+file = "mods/createnuclearindustrys-0.1.2.jar"
+hash = "46772e41cbc8bbd7c689c9585b5b4c5fe9df1d2305171eb975c2c7e2677308a5"
+
+[[files]]
 file = "mods/createpropulsion-2.1.jar"
 hash = "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a"
 
