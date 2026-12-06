@@ -9,10 +9,6 @@ file = "mods/CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar"
 hash = "7c24db9dcca87511d9aab50a677282990fcd3dad85c6d94f9e3fcaf66c359f09"
 
 [[files]]
-file = "mods/DnDesires-1.21.1-2.3a-BETA.jar"
-hash = "d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379"
-
-[[files]]
 file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
 hash = "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6"
 
