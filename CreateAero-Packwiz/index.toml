@@ -121,6 +121,10 @@ file = "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
 hash = "414782aba00502349da192c1affcd4cbaf653119ec26605453f1b0690b3f8cc5"
 
 [[files]]
+file = "mods/geckolib-neoforge-1.21.1-4.9.6.jar"
+hash = "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee"
+
+[[files]]
 file = "mods/gws_aeronautics_copycats-1.0.1.jar"
 hash = "06e99b64e36e2a34bc319563f00973ab0a17a0fdf5b823d99210e69e23e04724"
 
