@@ -161,6 +161,10 @@ file = "mods/packwiz-ard-neoforge-1.0.0-beta.12.jar"
 hash = "8c585fd61b5ad686b643af96d8036544365f3472c978734b801b75ade2a6f005"
 
 [[files]]
+file = "mods/railways-0.2.1+neoforge-mc1.21.1.jar"
+hash = "b7636c8b1b0352ed1a130dfe67f8bb574e2fc08803ed1cda4d3ea00505193914"
+
+[[files]]
 file = "mods/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar"
 hash = "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
 
