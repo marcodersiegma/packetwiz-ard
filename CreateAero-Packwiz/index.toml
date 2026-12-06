@@ -1,12 +1,20 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/Create Encased-1.21.1-1.10.1-fix1.jar"
+hash = "4dc71dd8620465d89b9914761c5d133e246d1eeadd8d648cba53e094982f0f28"
+
+[[files]]
 file = "mods/CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar"
 hash = "7c24db9dcca87511d9aab50a677282990fcd3dad85c6d94f9e3fcaf66c359f09"
 
 [[files]]
 file = "mods/DnDesires-1.21.1-2.3a-BETA.jar"
 hash = "d3f7f2384e8327c81671f2d48df15a0bba98ef04b727a430079cfc9145a7a379"
+
+[[files]]
+file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
+hash = "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6"
 
 [[files]]
 file = "mods/aeroworks-1.5.0.jar"
@@ -19,6 +27,10 @@ hash = "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
 [[files]]
 file = "mods/bits_n_bobs-2.3.5.jar"
 hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
+
+[[files]]
+file = "mods/caelus-neoforge-7.0.1+1.21.1.jar"
+hash = "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f"
 
 [[files]]
 file = "mods/copycats-3.0.11+mc.1.21.1-neoforge.jar"
@@ -37,8 +49,16 @@ file = "mods/create_aeronautics_transmission_linkage-0.2.9.jar"
 hash = "2b1015c61e66e6e9df0e74e819e2797882b9ca246afc431984858fce95752c41"
 
 [[files]]
+file = "mods/create_bb-1.0.8-1.21.1.jar"
+hash = "36a1cf8eaef08254085f9190b6a3130dd787747ee30fb8eeb606d6a6e0f9bf4f"
+
+[[files]]
 file = "mods/create_connected-1.3.4-mc1.21.1.jar"
 hash = "3b270005503a0bad5912d20e58414e1e627cc394bb0bf34f9dd07c4bc2116ffe"
+
+[[files]]
+file = "mods/create_jetpack_curios-1.2.0-neoforge-1.21.1.jar"
+hash = "b373a5a1483ba903ff9b696ffbf45b3e47aa514fed0fc880f7dbb6b9e8d293b0"
 
 [[files]]
 file = "mods/create_radar-5.1.3-1.21.1.jar"
@@ -73,12 +93,28 @@ file = "mods/createpropulsion-2.1.jar"
 hash = "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a"
 
 [[files]]
+file = "mods/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar"
+hash = "2f8e2041970bd7cc170cecad1f430e9a80b3d7834972a26d6bf046d5986c9d01"
+
+[[files]]
 file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
+file = "mods/dragonlib-3.0.29+mc1.21.1-neoforge.jar"
+hash = "33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493"
+
+[[files]]
+file = "mods/elytraslot-neoforge-9.0.2+1.21.1.jar"
+hash = "d86adf384390c40b144a296ef4fc11b72fd81e2780b264bd9ceb7b5ab9147399"
+
+[[files]]
 file = "mods/emi-1.1.24+1.21.1+neoforge.jar"
 hash = "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c"
+
+[[files]]
+file = "mods/ferritecore-7.0.3-neoforge.jar"
+hash = "d87ea28262715ebff45b8a82d493e6b468e7a4521bc021df5d88302196d030a8"
 
 [[files]]
 file = "mods/fzzy_config-0.7.7+fix1+1.21+neoforge.jar"
@@ -95,6 +131,18 @@ hash = "e546b5c9dfe17d5ccb0d44dd6e62860ea990070d60b1c26111ffd47d09da676b"
 [[files]]
 file = "mods/kotlinforforge-5.13.0-all.jar"
 hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+
+[[files]]
+file = "mods/linearbearing-1.3.5.jar"
+hash = "29563cdb52a82ac7d8b3aca823cd47a15c443e06314df06ca1a635ae9e91a253"
+
+[[files]]
+file = "mods/linearbearingsfix-1.0.3.jar"
+hash = "04afaaaf62951fc4cccfbb4468572fea2a876a6b5e872a6c60545d171fb21976"
+
+[[files]]
+file = "mods/lithium-neoforge-0.15.4+mc1.21.1.jar"
+hash = "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
 
 [[files]]
 file = "mods/loconautics-0.1.4BETA.jar"
