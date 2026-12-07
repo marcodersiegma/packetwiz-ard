@@ -13,6 +13,14 @@ file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
 hash = "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6"
 
 [[files]]
+file = "mods/Platform-neoforge-1.21.1-1.4.2.jar"
+hash = "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
+
+[[files]]
+file = "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
+hash = "af66aa2458f21c691b5c0feb14439e15c72e14051ed592050df1b6bf8bdeb089"
+
+[[files]]
 file = "mods/aeroworks-1.5.0.jar"
 hash = "7e9745569a75eb613a9f75c9308aa2c806d3f0fab3a272d98647a13d3fa41641"
 
