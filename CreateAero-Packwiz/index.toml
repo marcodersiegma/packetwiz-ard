@@ -105,6 +105,10 @@ file = "mods/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar"
 hash = "2f8e2041970bd7cc170cecad1f430e9a80b3d7834972a26d6bf046d5986c9d01"
 
 [[files]]
+file = "mods/createtreadmill-1.17.jar"
+hash = "44500be6581bc7bb95cb147df7c0ff420842db3994a81e29c5c3853aa5684a56"
+
+[[files]]
 file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
