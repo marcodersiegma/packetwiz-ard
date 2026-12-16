@@ -5,8 +5,8 @@ file = "mods/Create Encased-1.21.1-1.10.1-fix1.jar"
 hash = "4dc71dd8620465d89b9914761c5d133e246d1eeadd8d648cba53e094982f0f28"
 
 [[files]]
-file = "mods/CreateLazyTick-2.7.35-6.0.10-neoforge-1.21.1.jar"
-hash = "7c24db9dcca87511d9aab50a677282990fcd3dad85c6d94f9e3fcaf66c359f09"
+file = "mods/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar"
+hash = "d71a7c1ea8168a381b3793bd9287ea8fbd7cf8c058b63e9a33d19840719e04cb"
 
 [[files]]
 file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
@@ -27,6 +27,10 @@ hash = "7e9745569a75eb613a9f75c9308aa2c806d3f0fab3a272d98647a13d3fa41641"
 [[files]]
 file = "mods/azimuth-1.4.10.jar"
 hash = "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
+
+[[files]]
+file = "mods/balm-neoforge-1.21.1-21.0.68.jar"
+hash = "41aec12fadabbde86c6cad44b69996d6b23e1b8ac3a64ae64e4affeac82f18c5"
 
 [[files]]
 file = "mods/bits_n_bobs-2.3.5.jar"
@@ -69,6 +73,10 @@ file = "mods/create_jetpack_curios-1.2.0-neoforge-1.21.1.jar"
 hash = "b373a5a1483ba903ff9b696ffbf45b3e47aa514fed0fc880f7dbb6b9e8d293b0"
 
 [[files]]
+file = "mods/create_power_loader-2.0.5-mc1.21.1.jar"
+hash = "69fb0433dcba1597e7fbc06b2731ebd441f8ed99e20d8ec798d852d6865d1bd7"
+
+[[files]]
 file = "mods/create_radar-5.1.3-1.21.1.jar"
 hash = "f06300fe8a5e663720f38944094b2f367d6912e15a4e1c6c0daf4369cb6d2c25"
 
@@ -87,6 +95,10 @@ hash = "b06523ae3f565776e95ad60dd33d513bcad34200158ed72d8a214c0b33ee9031"
 [[files]]
 file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
 hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
+
+[[files]]
+file = "mods/createcontraptionterminals-1.21-1.4.0.jar"
+hash = "ce67a1d5543a1629460bcfd530f595e024fc89ebb7861bf1094aa398df19d9ee"
 
 [[files]]
 file = "mods/createdieselgenerators-1.21.1-1.3.16.jar"
@@ -109,7 +121,7 @@ file = "mods/createtreadmill-1.17.jar"
 hash = "44500be6581bc7bb95cb147df7c0ff420842db3994a81e29c5c3853aa5684a56"
 
 [[files]]
-file = "mods/curios-neoforge-9.5.1+1.21.1.jar"
+file = "mods/curios-neoforge-9.5.2+1.21.1.jar"
 hash = "a45df2125c26219974aba7507ffc9afe7b83acc941a386af3faacb1cc0056fde"
 
 [[files]]
@@ -123,6 +135,10 @@ hash = "d86adf384390c40b144a296ef4fc11b72fd81e2780b264bd9ceb7b5ab9147399"
 [[files]]
 file = "mods/emi-1.1.24+1.21.1+neoforge.jar"
 hash = "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c"
+
+[[files]]
+file = "mods/escalated-1.3.2+mc.1.21.1.jar"
+hash = "c25ee54ebec01dcf5d471853f862391e3636c185daa88dba519d66326d60b1be"
 
 [[files]]
 file = "mods/ferritecore-7.0.3-neoforge.jar"
@@ -143,6 +159,10 @@ hash = "06e99b64e36e2a34bc319563f00973ab0a17a0fdf5b823d99210e69e23e04724"
 [[files]]
 file = "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
 hash = "e546b5c9dfe17d5ccb0d44dd6e62860ea990070d60b1c26111ffd47d09da676b"
+
+[[files]]
+file = "mods/interiors-1.21.1-neoforge-0.6.1.jar"
+hash = "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5"
 
 [[files]]
 file = "mods/kotlinforforge-5.13.0-all.jar"
@@ -229,12 +249,24 @@ file = "mods/struts-1.3.1.jar"
 hash = "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
 
 [[files]]
+file = "mods/toms_storage-1.21-2.4.2.jar"
+hash = "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d"
+
+[[files]]
 file = "mods/trading_floor-3.0.16.jar"
 hash = "f0aacddb1f8f191f13b79c603e52bd49a6d1cb918078d8a3bdcb2621c88b8d40"
 
 [[files]]
 file = "mods/vivecraft-1.21.1-1.3.19-neoforge.jar"
 hash = "9028c7ab97a29178cc66ce00427def7eb0d65c604fc890a0a11cd9720cccd109"
+
+[[files]]
+file = "mods/waystones-neoforge-1.21.1-21.1.48.jar"
+hash = "55d35d06bc273a97324c0a24728d199dc9e42f43c57f62d3ec61969eb09bae06"
+
+[[files]]
+file = "mods/waystonessable-1.0.7.jar"
+hash = "617af6cffce9f5a939e1e376972ccba6da6b6eca89edfb92cf98e9e62b3e3c45"
 
 [[files]]
 file = "mods/worldedit-mod-7.3.8.jar"
