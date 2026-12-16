@@ -245,6 +245,10 @@ file = "mods/sta-0.7.0.jar"
 hash = "67a936cac6b43fa7f0d76a5897958ef28580bf22e8d75254b08d2fdfac90944e"
 
 [[files]]
+file = "mods/sta-0.7.1.jar"
+hash = "98efcc025f55a60021eb318249c84631f23d427ceac261d90dbc3abae508e0bd"
+
+[[files]]
 file = "mods/struts-1.3.1.jar"
 hash = "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
 
