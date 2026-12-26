@@ -41,6 +41,10 @@ file = "mods/bits_n_bobs-2.3.5.jar"
 hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
 
 [[files]]
+file = "mods/cablecars-1.1.2.jar"
+hash = "e11e7b037ad7fdc172c4cc374b0aa424e0ebe8a79092eedd19c011df0951c4a8"
+
+[[files]]
 file = "mods/caelus-neoforge-7.0.1+1.21.1.jar"
 hash = "432a645557f29de159d9edde2fd109f8e3b32ff30895b4fede04ee5f1a1a682f"
 
