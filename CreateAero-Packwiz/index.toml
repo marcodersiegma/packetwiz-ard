@@ -285,6 +285,10 @@ file = "mods/struts-1.3.1.jar"
 hash = "21002a8b6881a3d08da74f03f29ab23551db50d755d7e75b8b94847511d9a863"
 
 [[files]]
+file = "mods/terrabrush-neoforge-1.21.1-1.1.0.jar"
+hash = "2a9cbbdcdee07b06d4aaa0910aeb34ee676a7ea624239db7b6c0fbb4bc39ef72"
+
+[[files]]
 file = "mods/toms_storage-1.21-2.4.2.jar"
 hash = "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d"
 
