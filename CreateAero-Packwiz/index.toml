@@ -9,6 +9,10 @@ file = "mods/CreateLazyTick-2.7.36-6.0.10-neoforge-1.21.1.jar"
 hash = "d71a7c1ea8168a381b3793bd9287ea8fbd7cf8c058b63e9a33d19840719e04cb"
 
 [[files]]
+file = "mods/Design-n-Decor-1.21.1-2.2b.jar"
+hash = "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f"
+
+[[files]]
 file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
 hash = "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6"
 
@@ -135,6 +139,10 @@ hash = "44500be6581bc7bb95cb147df7c0ff420842db3994a81e29c5c3853aa5684a56"
 [[files]]
 file = "mods/curios-neoforge-9.6.1+1.21.1.jar"
 hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
+
+[[files]]
+file = "mods/dnd_aero_compat-1.0.0.jar"
+hash = "316407a113b7c7f8d7f41633707a5a77902e6da5598072c347c2aca0cb237406"
 
 [[files]]
 file = "mods/dragonlib-3.1.1+mc1.21.1-neoforge.jar"
