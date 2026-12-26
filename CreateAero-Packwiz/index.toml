@@ -101,6 +101,10 @@ file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
 hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
 
 [[files]]
+file = "mods/createchickennuggets-neoforge-1.21.1-1.0.1.jar"
+hash = "8b3ec3b420013e88385e3c852a5eea1c49b2f972bdefc86ff104e0088c3994df"
+
+[[files]]
 file = "mods/createcontraptionterminals-1.21-1.4.0.jar"
 hash = "ce67a1d5543a1629460bcfd530f595e024fc89ebb7861bf1094aa398df19d9ee"
 
@@ -113,28 +117,28 @@ file = "mods/createharmonics-neoforge-1.21.1-1.1.8.jar"
 hash = "935ff8813127bf14c14d026b45bcbab3375eb59e2b7276af50a8342216e88538"
 
 [[files]]
-file = "mods/createloveandwar-1.4.13-1.21.1.jar"
-hash = "b12db7101c083038a1997e62c91a7ac0d8832843a54a785c98d79ded2affb410"
+file = "mods/createloveandwar-1.5.1-1.21.1.jar"
+hash = "55a513b2d1a1f1664b3bd01a8e3619f29f95eae0e34ffe43affec3212d1dd6e4"
 
 [[files]]
 file = "mods/createpropulsion-2.1.jar"
 hash = "87a303f6d47b6f9e3bec2f6acb3cc23fd7ee78963cf439255c5aad6665a08e1a"
 
 [[files]]
-file = "mods/createrailwaysnavigator-0.10.1-beta+mc1.21.1-neoforge.jar"
-hash = "2f8e2041970bd7cc170cecad1f430e9a80b3d7834972a26d6bf046d5986c9d01"
+file = "mods/createrailwaysnavigator-0.10.2-beta+mc1.21.1-neoforge.jar"
+hash = "48d7b973650497f24026d03cbd826b0287f187a60507c4a510e0de6e2ebaa921"
 
 [[files]]
 file = "mods/createtreadmill-1.17.jar"
 hash = "44500be6581bc7bb95cb147df7c0ff420842db3994a81e29c5c3853aa5684a56"
 
 [[files]]
-file = "mods/curios-neoforge-9.6.0+1.21.1.jar"
-hash = "5ae6703ac25a5cfb138ce34924799b642021c8109aacef578e899e8591d67a3e"
+file = "mods/curios-neoforge-9.6.1+1.21.1.jar"
+hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
 
 [[files]]
-file = "mods/dragonlib-3.0.29+mc1.21.1-neoforge.jar"
-hash = "33a81190f76c9cbacced6c22685e4ccc3a025940c41d3abc6d29f4a558915493"
+file = "mods/dragonlib-3.1.1+mc1.21.1-neoforge.jar"
+hash = "2977dd4fcb30714c2e398d4f82a46d29d04a3652eeda848367090d5dcf939d51"
 
 [[files]]
 file = "mods/elytraslot-neoforge-9.0.2+1.21.1.jar"
@@ -169,8 +173,8 @@ file = "mods/gws_aeronautics_copycats-1.0.1.jar"
 hash = "06e99b64e36e2a34bc319563f00973ab0a17a0fdf5b823d99210e69e23e04724"
 
 [[files]]
-file = "mods/immersive_paintings-neoforge-1.21.1-0.8.2.jar"
-hash = "e546b5c9dfe17d5ccb0d44dd6e62860ea990070d60b1c26111ffd47d09da676b"
+file = "mods/immersive_paintings-neoforge-1.21.1-0.8.3.jar"
+hash = "bfdd714c2278f4a97fb2714e9ef7db43b03b734803be3e5ff51ebdb02aa1cfcb"
 
 [[files]]
 file = "mods/interiors-1.21.1-neoforge-0.6.1.jar"
@@ -193,8 +197,8 @@ file = "mods/lithium-neoforge-0.15.4+mc1.21.1.jar"
 hash = "488f33216030c1cb0baa33e59de3d657d08d5795a6c2080c8c8bbbc133fc8757"
 
 [[files]]
-file = "mods/loconautics-0.1.4BETA.jar"
-hash = "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
+file = "mods/loconautics-0.1.5BETA.jar"
+hash = "61b5cdc13288df2612ac6ed10459bc4c1625b14d6443834a492e9df56989ded9"
 
 [[files]]
 file = "mods/matthiesen-core-neoforge-2.0.2.jar"
