@@ -13,12 +13,20 @@ file = "mods/Design-n-Decor-1.21.1-2.2b.jar"
 hash = "af0264e8ba44b77744d9a6173b79fcc39758c5b975fbb377d4000e85bfcd2c8f"
 
 [[files]]
+file = "mods/Jade-1.21.1-NeoForge-15.10.6.jar"
+hash = "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
+
+[[files]]
 file = "mods/NoChatReports-NEOFORGE-1.21.1-v2.9.1.jar"
 hash = "866ac9a47afcd829bdb03890b5d8f80bb4c6f47332c64717b6e909bee51337b6"
 
 [[files]]
 file = "mods/Platform-neoforge-1.21.1-1.4.2.jar"
 hash = "56f63d73614e35841f6f8ac79d2eb2f7d8b9ff6414272eecac19274644c849ac"
+
+[[files]]
+file = "mods/Steam_Rails-1.8.2+neoforge-mc1.21.1.jar"
+hash = "35aa19305ded43a6bf1d7271f3a99670043fa7cba5d3d5c9e5b54a7c07c44906"
 
 [[files]]
 file = "mods/VanillaBackport-neoforge-1.21.1-1.2.2.jar"
@@ -157,12 +165,12 @@ file = "mods/curios-neoforge-9.6.1+1.21.1.jar"
 hash = "84188457b9ef22e74113f1856fca7ffeb1195445627bfdf976f2e3006f0f3f5b"
 
 [[files]]
-file = "mods/dnd_aero_compat-1.0.0.jar"
-hash = "316407a113b7c7f8d7f41633707a5a77902e6da5598072c347c2aca0cb237406"
+file = "mods/dnd_aero_compat-1.1.1.jar"
+hash = "694e2386456fb1e9615aaf889425ade17821cc51b786630b10e47b48c1150419"
 
 [[files]]
-file = "mods/dragonlib-3.1.1+mc1.21.1-neoforge.jar"
-hash = "2977dd4fcb30714c2e398d4f82a46d29d04a3652eeda848367090d5dcf939d51"
+file = "mods/dragonlib-3.1.2+mc1.21.1-neoforge.jar"
+hash = "d5dca2eca9119ca9f1a701b5ee6c673632a2ad1881460056e277dcabc9103a88"
 
 [[files]]
 file = "mods/elytraslot-neoforge-9.0.2+1.21.1.jar"
@@ -205,8 +213,8 @@ file = "mods/interiors-1.21.1-neoforge-0.6.1.jar"
 hash = "0d1326fb8b67623ae1c69a63b788dcdcecaf8df400c7d8e5e55ace79a5166fe5"
 
 [[files]]
-file = "mods/kotlinforforge-5.13.0-all.jar"
-hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+file = "mods/kotlinforforge-5.14.0-all.jar"
+hash = "129427a4edd2e9863b501ca71b0ced8b3234df3259db97650b17e00e4da04c88"
 
 [[files]]
 file = "mods/linearbearing-1.3.5.jar"
@@ -235,10 +243,6 @@ hash = "2979a8a3f44e5d5df4f9f6315d18c220f3debf736bb8a2c2740acdfb13bd820f"
 [[files]]
 file = "mods/packwiz-ard-neoforge-1.0.0-beta.12.jar"
 hash = "8c585fd61b5ad686b643af96d8036544365f3472c978734b801b75ade2a6f005"
-
-[[files]]
-file = "mods/railways-0.2.1+neoforge-mc1.21.1.jar"
-hash = "b7636c8b1b0352ed1a130dfe67f8bb574e2fc08803ed1cda4d3ea00505193914"
 
 [[files]]
 file = "mods/recipick-neoforge-1.21.1-1.2.0.jar"
