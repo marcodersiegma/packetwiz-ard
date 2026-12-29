@@ -89,6 +89,10 @@ file = "mods/create-circuit-board-1.21.1.jar"
 hash = "c878480dd3608d10d05a17b7cc0de035c79635215649674c1397592e40b8c90c"
 
 [[files]]
+file = "mods/create-collision-fix-1.0.0.jar"
+hash = "0db69ea01687f93c5f7f2268ce3306f8bef2c813b18da3faa0fd503ce9765783"
+
+[[files]]
 file = "mods/create-stuff-additions_neoforge-1.21.1_v2.1.5a.jar"
 hash = "598bb668a67e9e9c7726c410654e01cf1f17203cba8f8b9ae25d493d31129987"
 
