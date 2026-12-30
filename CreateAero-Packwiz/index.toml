@@ -137,6 +137,10 @@ file = "mods/createaddition-1.7.2.jar"
 hash = "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
 
 [[files]]
+file = "mods/createadvancedoptimization-1.7.jar"
+hash = "b06523ae3f565776e95ad60dd33d513bcad34200158ed72d8a214c0b33ee9031"
+
+[[files]]
 file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
 hash = "ea017ab94637032d039899d88404838d173fa0e6286657cae6a6c3af459e87ca"
 
