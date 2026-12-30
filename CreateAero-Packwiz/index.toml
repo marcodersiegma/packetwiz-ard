@@ -329,16 +329,16 @@ file = "mods/smart_bounds-1.1.0.jar"
 hash = "506ef97305ceda8d82d65621d72096ac9a20decfc58cabafe55fa3a771cd646b"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.28.2310.jar"
-hash = "403e730e6d3977bb16c6adc50ca8b5c15c492497525cb00144fa74550ca1f3c6"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.30.2324.jar"
+hash = "2161d7b9f5eca623ea41fa2f03f14b99105142e8c75e944e561b3a61ab8c76e0"
 
 [[files]]
 file = "mods/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
 hash = "dcc40db2521e7b4cb46be241a0a83cf09bb5a96f358af48192c0168ca6be21cf"
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.55.2561.jar"
-hash = "3dce982f3a90b5520c7d971f9419f0b482ce85b3e1ba8f41ed2b5221ae78ed08"
+file = "mods/sophisticatedcore-1.21.1-1.5.56.2569.jar"
+hash = "930b0ea5a624f2f60b0263e1f260c2f8e298d96c2ee52375e1f1ed73a388c5a4"
 
 [[files]]
 file = "mods/sta-0.7.0.jar"
