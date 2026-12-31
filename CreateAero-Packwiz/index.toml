@@ -137,8 +137,8 @@ file = "mods/createaddition-1.7.2.jar"
 hash = "71e9c3ac39089e72c1e47a129a44e41eb55efc9534eecfdead8da8fb64313414"
 
 [[files]]
-file = "mods/createadvancedoptimization-1.7.jar"
-hash = "b06523ae3f565776e95ad60dd33d513bcad34200158ed72d8a214c0b33ee9031"
+file = "mods/createadvancedoptimization-1.8.jar"
+hash = "b36a3acfe39a8114ed57fe6ad60d0abeafc5d45da83b22e7220dd5f1d89cdd21"
 
 [[files]]
 file = "mods/createbigcannons-5.11.7+mc.1.21.1.jar"
@@ -333,20 +333,16 @@ file = "mods/smart_bounds-1.1.0.jar"
 hash = "506ef97305ceda8d82d65621d72096ac9a20decfc58cabafe55fa3a771cd646b"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.30.2324.jar"
-hash = "2161d7b9f5eca623ea41fa2f03f14b99105142e8c75e944e561b3a61ab8c76e0"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.30.2330.jar"
+hash = "5194bcf625bb65c2449dfa72be63c18e765e765aaa17b6b7a6af315de2a0a488"
 
 [[files]]
 file = "mods/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
 hash = "dcc40db2521e7b4cb46be241a0a83cf09bb5a96f358af48192c0168ca6be21cf"
 
 [[files]]
-file = "mods/sophisticatedcore-1.21.1-1.5.56.2569.jar"
-hash = "930b0ea5a624f2f60b0263e1f260c2f8e298d96c2ee52375e1f1ed73a388c5a4"
-
-[[files]]
-file = "mods/sta-0.7.0.jar"
-hash = "67a936cac6b43fa7f0d76a5897958ef28580bf22e8d75254b08d2fdfac90944e"
+file = "mods/sophisticatedcore-1.21.1-1.5.56.2579.jar"
+hash = "a78ec5b93d5b4a76144b39988895587d00b44fc2e51b92e1753786035268cadc"
 
 [[files]]
 file = "mods/sta-0.7.1.jar"
