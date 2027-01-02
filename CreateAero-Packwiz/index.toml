@@ -61,8 +61,8 @@ file = "mods/bits_n_bobs-2.3.5.jar"
 hash = "3e1647383c6ed1d629b6f20210179d5870bcbf8ba2a2a0ec58af69b53513db68"
 
 [[files]]
-file = "mods/cablecars-1.1.2.jar"
-hash = "e11e7b037ad7fdc172c4cc374b0aa424e0ebe8a79092eedd19c011df0951c4a8"
+file = "mods/cablecars-1.2.0.jar"
+hash = "a8fda24527cb933994d664cdf59b2453eb3f8699e933a2691f60edb358ac088a"
 
 [[files]]
 file = "mods/caelus-neoforge-7.0.1+1.21.1.jar"
@@ -165,8 +165,8 @@ file = "mods/createharmonics-neoforge-1.21.1-1.1.8.jar"
 hash = "935ff8813127bf14c14d026b45bcbab3375eb59e2b7276af50a8342216e88538"
 
 [[files]]
-file = "mods/createloveandwar-1.5.1-1.21.1.jar"
-hash = "55a513b2d1a1f1664b3bd01a8e3619f29f95eae0e34ffe43affec3212d1dd6e4"
+file = "mods/createloveandwar-1.7.5-1.21.1.jar"
+hash = "3d59c212a7b9b0109ad45f9d68453e16da6abc6cd4002ccc41350ebcf9e1e429"
 
 [[files]]
 file = "mods/createpropulsion-2.1.jar"
@@ -309,8 +309,8 @@ file = "mods/sablecreativedim-1.1.0.jar"
 hash = "0613dbab6fcddcca8eb7ded0515db321e98ce251e536aa464d26f2abf47decd7"
 
 [[files]]
-file = "mods/sablefloaters-1.0.1.jar"
-hash = "0a2e8c4e4f2b164cc4a9d7f66b62620dafccfd0fb9163f1b83ae6efbaa93559b"
+file = "mods/sablefloaters-1.1.0.jar"
+hash = "628e76309ec9a1d93b9da44e56f4b438bc8405e5b0d0c083ca423b43e76806c2"
 
 [[files]]
 file = "mods/servercore-neoforge-1.5.19+1.21.1.jar"
@@ -333,8 +333,8 @@ file = "mods/smart_bounds-1.1.0.jar"
 hash = "506ef97305ceda8d82d65621d72096ac9a20decfc58cabafe55fa3a771cd646b"
 
 [[files]]
-file = "mods/sophisticatedbackpacks-1.21.1-3.26.30.2330.jar"
-hash = "5194bcf625bb65c2449dfa72be63c18e765e765aaa17b6b7a6af315de2a0a488"
+file = "mods/sophisticatedbackpacks-1.21.1-3.26.30.2332.jar"
+hash = "130243b12f2fb9429621317e32bc844a7e760a375d433cc139f784ad106a32fd"
 
 [[files]]
 file = "mods/sophisticatedbackpackscreateintegration-1.21.1-0.2.3.194.jar"
@@ -361,12 +361,16 @@ file = "mods/toms_storage-1.21-2.4.2.jar"
 hash = "a703e28391b914298223a515238c8729007606f2f967a83b65b8d5cb39e0789d"
 
 [[files]]
+file = "mods/tracks-neoforge-1.21.1-1.0.1.jar"
+hash = "b126b2522a129c13ebec6491b8602726bad9a3df201cf906468ba583796125c8"
+
+[[files]]
 file = "mods/trading_floor-3.0.16.jar"
 hash = "f0aacddb1f8f191f13b79c603e52bd49a6d1cb918078d8a3bdcb2621c88b8d40"
 
 [[files]]
-file = "mods/vivecraft-1.21.1-1.3.19-neoforge.jar"
-hash = "9028c7ab97a29178cc66ce00427def7eb0d65c604fc890a0a11cd9720cccd109"
+file = "mods/vivecraft-1.21.1-1.3.20-neoforge.jar"
+hash = "1aaa7d38332b29d7681ab991fa179250b246e331c828e10467ca0e8eb0a4d0e2"
 
 [[files]]
 file = "mods/vrapi-3.0.12-1.21.1-neoforge.jar"
